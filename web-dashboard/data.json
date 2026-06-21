@@ -1,0 +1,104 @@
+{
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "price": "180.50",
+      "volume": "1000000",
+      "change": 2.5,
+      "marketCap": "2800B",
+      "peRatio": "25.3",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "GOOGL",
+      "price": "140.20",
+      "volume": "500000",
+      "change": 1.2,
+      "marketCap": "1500B",
+      "peRatio": "28.5",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "MSFT",
+      "price": "425.75",
+      "volume": "800000",
+      "change": -0.8,
+      "marketCap": "3200B",
+      "peRatio": "32.1",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "TSLA",
+      "price": "242.30",
+      "volume": "1500000",
+      "change": 3.4,
+      "marketCap": "800B",
+      "peRatio": "65.2",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "AMZN",
+      "price": "185.40",
+      "volume": "600000",
+      "change": 0.9,
+      "marketCap": "1900B",
+      "peRatio": "42.8",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "META",
+      "price": "520.65",
+      "volume": "400000",
+      "change": 2.1,
+      "marketCap": "1400B",
+      "peRatio": "18.9",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "NVDA",
+      "price": "875.20",
+      "volume": "2000000",
+      "change": 5.2,
+      "marketCap": "2150B",
+      "peRatio": "58.3",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "JPM",
+      "price": "198.45",
+      "volume": "800000",
+      "change": -1.3,
+      "marketCap": "550B",
+      "peRatio": "11.2",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "V",
+      "price": "290.15",
+      "volume": "450000",
+      "change": 0.5,
+      "marketCap": "600B",
+      "peRatio": "38.9",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    },
+    {
+      "symbol": "WMT",
+      "price": "89.30",
+      "volume": "550000",
+      "change": -0.3,
+      "marketCap": "240B",
+      "peRatio": "22.1",
+      "status": "PROCESSED",
+      "date": "2026-06-21"
+    }
+  ]
+}
